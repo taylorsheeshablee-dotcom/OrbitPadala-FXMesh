@@ -1,0 +1,1 @@
+export const zkPolicy = { statement: "ZK range proof roadmap: prove transfer is under AML threshold without exposing exact household remittance amount publicly.", nullifierProtection: true, capabilityGate: 'Check CAP-0059/CAP-0074/CAP-0075 support on the target network before production use.' };

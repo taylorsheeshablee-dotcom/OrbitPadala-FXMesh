@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "network": "stellar:testnet",
+  "project": "03-ofw-remittance-platform",
+  "hash": "b0c58ba1105f809be2e96a172f92e8e8fead9ad654137ce8d139ebcce748155c",
+  "ledger": 2931680,
+  "source": "GCGJPP25WU5ZKPRK7JPIDRNLU7ULEVYRZAYTNOI6XI5HQUA5IXFHJM4V",
+  "destination": "GAA376RBZ5CLEIRQFVCQPJQNR4HCJLPHLFVHMMJDEWRKAAAOSONLRIEQ",
+  "amount": "1 XLM",
+  "explorer": "https://stellar.expert/explorer/testnet/tx/b0c58ba1105f809be2e96a172f92e8e8fead9ad654137ce8d139ebcce748155c",
+  "testedAt": "2026-06-05T14:33:49.958Z"
+}
